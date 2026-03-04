@@ -1,0 +1,60 @@
+**Privacy Policy for AR Alphabet Book App**
+
+**Effective Date:** March 2026
+
+Thank you for using the AR Alphabet Book App. This application is designed to help children learn alphabets interactively using Augmented Reality (AR).
+
+This Privacy Policy explains how the application handles information.
+
+### 1. Information We Collect
+
+The AR Alphabet Book App does not collect, store, or share any personal information from users.
+
+The application operates entirely on the user’s device and does not require account creation or personal data input.
+
+### 2. Camera Permission
+
+The application requires access to the device camera. The camera is used only for the purpose of detecting images or alphabets from the AR book so that 3D models can be displayed on the screen.
+
+The camera feed is processed in real-time on the device and is not recorded, stored, or transmitted to any external servers.
+
+### 3. Children’s Privacy
+
+This application is designed for educational purposes for children. The app does not collect any personal information from children or any other users.
+
+Parents and guardians can safely allow children to use this application.
+
+### 4. Data Storage
+
+The application does not store any personal or sensitive user data.
+
+All AR processing happens locally on the device.
+
+### 5. Internet Usage
+
+The application may require internet access only for downloading updates or additional educational content if enabled in future versions.
+
+No personal data is transmitted during this process.
+
+### 6. Third-Party Services
+
+The application may use third-party technologies such as Unity and Vuforia for Augmented Reality functionality. These technologies operate within the application environment and do not collect personal user data through this app.
+
+### 7. Security
+
+Since the application does not collect or store user data, there is minimal risk related to data security.
+
+### 8. Changes to This Privacy Policy
+
+This Privacy Policy may be updated from time to time. Any updates will be reflected in the latest version available through the app store listing.
+
+### 9. Contact
+
+If you have any questions regarding this Privacy Policy, you can contact us at:
+
+**Developer Name:** Jigar Pandya
+
+
+---
+
+© 2026 AR Alphabet Book App
